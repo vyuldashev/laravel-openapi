@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Vyuldashev\LaravelOpenApi\Tests\Builders;
 
+use PHPUnit\Framework\Attributes\DataProvider;
 use Vyuldashev\LaravelOpenApi\Builders\InfoBuilder;
 use Vyuldashev\LaravelOpenApi\Tests\TestCase;
 
@@ -16,6 +17,7 @@ class InfoBuilderTest extends TestCase
      * @param  array  $expected
      * @return void
      */
+    #[DataProvider('providerBuildContact')]
     public function testBuildContact(array $config, array $expected): void
     {
         $SUT = new InfoBuilder();
